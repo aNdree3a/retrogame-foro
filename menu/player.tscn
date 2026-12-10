@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dovukbup77b01"]
+
+[ext_resource type="Script" uid="uid://c6ifa4lhclty3" path="res://Scenes/scripts/player.gd" id="1_cvnsp"]
+[ext_resource type="Texture2D" uid="uid://ccxjn1vga4ydl" path="res://fourSeasonsPlatformer_ [tileset, version 2.0]/midground_/Captura de pantalla 2026-12-03 a la(s) 15.03.16 (1).png" id="2_cvnsp"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mxwrx"]
+radius = 25.0
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1393756144 groups=["player"]]
+script = ExtResource("1_cvnsp")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=601499595]
+position = Vector2(2.999999, 0.9999995)
+scale = Vector2(0.055257563, 0.045358654)
+texture = ExtResource("2_cvnsp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1622586139]
+position = Vector2(0, 2)
+shape = SubResource("CircleShape2D_mxwrx")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1414174471]
+zoom = Vector2(1.5, 1.5)

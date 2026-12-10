@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://bc1i45asgoi7u"]
+
+[ext_resource type="Texture2D" uid="uid://c3427gkpsa1g1" path="res://fon.jpg" id="1_v6bag"]
+
+[sub_resource type="GDScript" id="GDScript_g3dr0"]
+
+[sub_resource type="Theme" id="Theme_gmcsc"]
+
+[sub_resource type="SystemFont" id="SystemFont_x7udj"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_a7kq6"]
+font = SubResource("SystemFont_x7udj")
+font_size = 44
+font_color = Color(0.96615285, 0.42789936, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bj1uy"]
+bg_color = Color(0.48350102, 0.29712847, 0.79904133, 1)
+
+[node name="MenuPrincipal" type="Control" unique_id=388881299]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = SubResource("GDScript_g3dr0")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1180241357]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.56700003
+anchor_bottom = 0.67800003
+offset_left = 120.0
+offset_top = 56.0
+offset_right = 384.81598
+offset_bottom = 214.65598
+
+[node name="Fon" type="Sprite2D" parent="TextureRect" unique_id=819044117]
+light_mask = 0
+position = Vector2(455, 271.5)
+scale = Vector2(0.8313953, 0.85026044)
+texture = ExtResource("1_v6bag")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1570826996]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -149.0
+offset_top = -120.0
+offset_right = 149.0
+offset_bottom = 120.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_gmcsc")
+theme_override_constants/separation = 13
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1519155175]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "AVENTURA CANINA"
+label_settings = SubResource("LabelSettings_a7kq6")
+
+[node name="BotonJugar" type="Button" parent="VBoxContainer" unique_id=304873829]
+custom_minimum_size = Vector2(250, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_bj1uy")
+text = "JUGAR"
+
+[node name="BotonSalir" type="Button" parent="VBoxContainer" unique_id=431869889]
+custom_minimum_size = Vector2(250, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "SALIR"
