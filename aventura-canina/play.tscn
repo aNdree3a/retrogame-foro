@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://r4d8vmsm8wib"]
+
+[ext_resource type="Texture2D" uid="uid://4blxpbk5cmx2" path="res://fourSeasonsPlatformer_ [tileset, version 2.0]/fourSeasonsPlatformer_ [tileset, version 2.0]/Multimedia (3).png" id="1_b5e5s"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_b5e5s"]
+radius = 43.737854
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wnt6v"]
+atlas = ExtResource("1_b5e5s")
+region = Rect2(0, 0, 224, 151)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yuxfv"]
+atlas = ExtResource("1_b5e5s")
+region = Rect2(224, 0, 224, 151)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2jglr"]
+atlas = ExtResource("1_b5e5s")
+region = Rect2(448, 0, 224, 151)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ca36m"]
+atlas = ExtResource("1_b5e5s")
+region = Rect2(672, 0, 224, 151)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j5m8q"]
+atlas = ExtResource("1_b5e5s")
+region = Rect2(1120, 0, 224, 151)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_earb5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wnt6v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yuxfv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2jglr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ca36m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j5m8q")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}]
+
+[node name="Play" type="CharacterBody2D" unique_id=1464036015]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=817936261]
+position = Vector2(311, 124)
+shape = SubResource("CircleShape2D_b5e5s")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=587594359]
+position = Vector2(296, 101)
+scale = Vector2(0.5625, 0.68543047)
+sprite_frames = SubResource("SpriteFrames_earb5")
+animation = &"Idle"
+frame_progress = 0.55071473

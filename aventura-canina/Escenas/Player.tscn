@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://bgc867eqy3qhd"]
+
+[ext_resource type="Script" uid="uid://cepf2ehhkl4pd" path="res://Scripts/player.gd" id="1_wwpud"]
+[ext_resource type="Texture2D" uid="uid://dempnxvpekdj5" path="res://Gemini_Generated_Image_aqkk43aqkk43aqkk 1 (1).png" id="2_wwpud"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_dvy1w"]
+radius = 25.019993
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c1rio"]
+atlas = ExtResource("2_wwpud")
+region = Rect2(955, 192, 191, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hhy33"]
+atlas = ExtResource("2_wwpud")
+region = Rect2(764, 576, 191, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5hhfp"]
+atlas = ExtResource("2_wwpud")
+region = Rect2(1146, 192, 191, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kwdw2"]
+atlas = ExtResource("2_wwpud")
+region = Rect2(573, 0, 191, 192)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dvy1w"]
+animations = [{
+"frames": [],
+"loop": 1,
+"name": &"new_animation",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c1rio")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hhy33")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5hhfp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kwdw2")
+}],
+"loop": 1,
+"name": &"new_animation_1",
+"speed": 5.0
+}]
+
+[node name="Player" type="CharacterBody2D" unique_id=1937269489]
+script = ExtResource("1_wwpud")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1859118221]
+position = Vector2(124, 84)
+shape = SubResource("CircleShape2D_dvy1w")
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=1481884876]
+position = Vector2(118.12499, 83.50001)
+scale = Vector2(-0.33031362, 0.24051957)
+sprite_frames = SubResource("SpriteFrames_dvy1w")
+animation = &"new_animation_1"
+autoplay = "new_animation_1"
+frame_progress = 0.56293213
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1309874557]
+position = Vector2(-2, 0)
