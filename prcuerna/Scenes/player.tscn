@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://d0iwv1vpjj2co"]
+
+[ext_resource type="Script" uid="uid://b6bb7oy53hssj" path="res://Access/scripts/player.gd" id="1_fui21"]
+[ext_resource type="Texture2D" uid="uid://bwrxbwtf04vrh" path="res://Access/fourSeasonsPlatformer_ [tileset, version 2.0]/background_/Gemini_Generated_Image_cjtd3mcjtd3mcjtd.png" id="2_cvnsp"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6t5aa"]
+atlas = ExtResource("2_cvnsp")
+region = Rect2(0, 202, 135, 202)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vgqql"]
+atlas = ExtResource("2_cvnsp")
+region = Rect2(135, 202, 135, 202)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fkybt"]
+atlas = ExtResource("2_cvnsp")
+region = Rect2(270, 202, 135, 202)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x3wgy"]
+atlas = ExtResource("2_cvnsp")
+region = Rect2(405, 202, 135, 202)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3smsa"]
+atlas = ExtResource("2_cvnsp")
+region = Rect2(540, 202, 135, 202)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8erm5"]
+atlas = ExtResource("2_cvnsp")
+region = Rect2(675, 202, 135, 202)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f1ek2"]
+atlas = ExtResource("2_cvnsp")
+region = Rect2(810, 202, 135, 202)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tx1dd"]
+atlas = ExtResource("2_cvnsp")
+region = Rect2(945, 202, 135, 202)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_b7adt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6t5aa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vgqql")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fkybt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x3wgy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3smsa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8erm5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f1ek2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tx1dd")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_46meq"]
+size = Vector2(25.5, 18)
+
+[node name="player" type="CharacterBody2D" unique_id=136454624 groups=["player"]]
+script = ExtResource("1_fui21")
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=1469991222]
+position = Vector2(2.9999995, 1.0000019)
+scale = Vector2(0.23405747, 0.13077557)
+sprite_frames = SubResource("SpriteFrames_b7adt")
+animation = &"Idle"
+frame = 6
+frame_progress = 0.99479157
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=234448481]
+position = Vector2(4.25, 4)
+shape = SubResource("RectangleShape2D_46meq")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=76789932]
+zoom = Vector2(3.5, 3.5)
